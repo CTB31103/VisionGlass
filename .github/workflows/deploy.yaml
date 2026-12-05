@@ -11,9 +11,7 @@ jobs:
     environment: prod
     steps:
       - name: Setup Tailscale
-        uses: tailscale/github-action@v2
-        env:
-          TS_EXPERIMENT_OAUTH_AUTHKEY: true
+        uses: tailscale/github-action@v4
         with:
           hostname: Github-actions
           oauth-client-id: ${{ secrets.TS_OAUTH_CLIENT_ID }}
